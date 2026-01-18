@@ -1,7 +1,7 @@
 from abc import ABC, abstractmethod
 
-from entities.user import User
-from repositories.user import UserRepository
+from core.entities.user import User
+from core.repositories.user import UserRepository
 
 
 class UserService(ABC):
